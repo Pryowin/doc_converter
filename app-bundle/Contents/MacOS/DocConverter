@@ -1,0 +1,8 @@
+#!/bin/bash
+# Finder launches apps with a minimal PATH; include common tool locations.
+export PATH="/Library/TeX/texbin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
+
+APP_DIR="$(cd "$(dirname "$0")/../.." && pwd)"
+RESOURCES="$APP_DIR/Contents/Resources"
+
+exec /usr/bin/python3 "$RESOURCES/docconverter.py"

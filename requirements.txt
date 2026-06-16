@@ -1,0 +1,3 @@
+# Uses Python standard library only (tkinter + subprocess).
+# Requires Pandoc: brew install pandoc
+# For PDF output: brew install --cask basictex

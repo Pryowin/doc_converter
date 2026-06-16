@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*~
+.cursor/
+
+# Built macOS app bundle (run ./build_app.sh to create)
+DocConverter.app/
+
+# Icon build intermediates
+assets/icon-square.png
+DocConverter.iconset/
+
+# Local test outputs
+output/
